@@ -1,0 +1,57 @@
+teleop_config:
+
+  # 1) map 的 key 来源（必须是 string_array）
+  pose_names:
+    type: string_array
+    default_value: ["pose_init", "pose_1", "pose_2", "pose_3"]
+    description: "Names of predefined poses"
+
+  joystick:
+    axis_linear_max:
+      type: double
+      default_value: 0.5
+      description: "max joystick linear velocity"
+      validation:
+        bounds<>: [0.0, 1.0]
+    axis_angular_max:
+      type: double
+      default_value: 0.5
+      description: "max joystick angular velocity"
+      validation:
+        bounds<>: [0.0, 1.0]
+    deadzone:
+      type: double
+      default_value: 0.1
+      description: "joystick deadzone"
+      validation:
+        bounds<>: [0.0, 1.0]
+
+  # 2) 这里写一次 pose“类型/结构”，会对每个 pose_name 复用
+  predefined_poses:
+    __map_pose_names:
+      position:
+        x:
+          type: double
+          default_value: 0.0
+          description: "pose x position"
+        y:
+          type: double
+          default_value: 0.0
+          description: "pose y position"
+        z:
+          type: double
+          default_value: 1.0
+          description: "pose z position"
+      orientation:
+        roll:
+          type: double
+          default_value: 0.0
+          description: "pose roll orientation"
+        pitch:
+          type: double
+          default_value: 0.0
+          description: "pose pitch orientation"
+        yaw:
+          type: double
+          default_value: 0.0
+          description: "pose yaw orientation"

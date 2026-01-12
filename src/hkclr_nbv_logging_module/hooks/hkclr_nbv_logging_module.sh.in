@@ -1,0 +1,11 @@
+_ws_root="$(cd "${COLCON_CURRENT_PREFIX}/.." && pwd)"
+
+# ROS2 builtin logs
+if [ -z "${ROS_LOG_DIR}" ]; then
+  export ROS_LOG_DIR="${_ws_root}/log/ros2_runtime"
+fi
+
+# Your custom logging module outputs
+if [ -z "${NBV_LOG_DIR}" ]; then
+  export NBV_LOG_DIR="${_ws_root}/log/nbv_sessions"
+fi
