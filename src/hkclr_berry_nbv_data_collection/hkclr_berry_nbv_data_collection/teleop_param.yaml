@@ -1,7 +1,6 @@
 teleop_config:
-
   # 1) map 的 key 来源（必须是 string_array）
-  pose_names:
+  poses:
     type: string_array
     default_value: ["pose_init", "pose_1", "pose_2", "pose_3"]
     description: "Names of predefined poses"
@@ -26,32 +25,30 @@ teleop_config:
       validation:
         bounds<>: [0.0, 1.0]
 
-  # 2) 这里写一次 pose“类型/结构”，会对每个 pose_name 复用
   predefined_poses:
-    __map_pose_names:
-      position:
+    __map_poses:
         x:
           type: double
-          default_value: 0.0
+          default_value: 0.7000
           description: "pose x position"
         y:
           type: double
-          default_value: 0.0
+          default_value: 0.0000
           description: "pose y position"
         z:
           type: double
-          default_value: 1.0
+          default_value: 1.5000
           description: "pose z position"
-      orientation:
+      
         roll:
           type: double
-          default_value: 0.0
+          default_value: 0.0000
           description: "pose roll orientation"
         pitch:
           type: double
-          default_value: 0.0
+          default_value: 1.0000
           description: "pose pitch orientation"
         yaw:
           type: double
-          default_value: 0.0
+          default_value: -3.1400
           description: "pose yaw orientation"

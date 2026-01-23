@@ -10,7 +10,7 @@ from launch_ros.actions import Node
 
 
 def generate_launch_description():
-    pkg_name = 'sim_scene'  # 按实际修改
+    pkg_name = 'hkclr_berry_nbv_sim_gazebo'  # 按实际修改
     pkg_share = get_package_share_directory(pkg_name)
 
     default_world = os.path.join(pkg_share, 'worlds', 'test_scene.sdf')
@@ -39,6 +39,8 @@ def generate_launch_description():
     models_path = os.path.join(pkg_share, 'models')
     existing = os.environ.get('GZ_SIM_RESOURCE_PATH', '')
     gz_resource_path = models_path if not existing else (models_path + os.pathsep + existing)
+
+    set_gz_resource_path = SetEnvironmentVariable('GZ_SIM_RESOURCE_PATH', gz_resource_path)
 
     # Start Gazebo Sim
     ros_gz_sim_share = get_package_share_directory('ros_gz_sim')
@@ -87,7 +89,7 @@ def generate_launch_description():
     set_pose_bridge = Node(
         package='ros_gz_bridge',
         executable='parameter_bridge',
-        name='gz_control_service_bridge',
+        name='gz_set_pose_service_bridge',
         output='screen',
         arguments=[
             '/world/gz_world/set_pose@ros_gz_interfaces/srv/SetEntityPose'
@@ -98,16 +100,26 @@ def generate_launch_description():
         parameters=[{'use_sim_time': use_sim_time}],
     )
 
+
+    fix_pc_tf_node = Node(
+        package=pkg_name,
+        executable='fix_pc_tf.py',
+        name='fix_pc_tf',
+        output='screen',
+        remappings=[
+            ('/rgbd_camera/points_fixed', '/rgbd_camera/pcd_fixed'),
+        ],
+        parameters=[{'use_sim_time': use_sim_time}],
+    )
     return LaunchDescription([
-        
+        set_gz_resource_path,
         declare_world,
         declare_use_sim_time,
+        declare_headless,
+        start_gz_gui,
+        start_gz_headless,
         bridge,
         control_bridge,
         set_pose_bridge,
-        declare_headless,
-
-        start_gz_gui,
-        start_gz_headless,
-
+        fix_pc_tf_node
     ])

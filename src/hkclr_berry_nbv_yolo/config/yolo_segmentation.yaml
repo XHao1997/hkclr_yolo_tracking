@@ -1,0 +1,17 @@
+
+yolo_segmentation_node:
+  model: /home/hao/hkclr_yolo_tracking/src/hkclr_berry_nbv_yolo/weights/best.pt
+  image_height: 480
+  image_width: 640
+  conf_threshold: 0.55
+  iou_threshold: 0.45
+  device: "cuda:0"
+  fuse_model: false  
+  yolo_encoding: "bgr8"
+  classes: "purple_ball"
+  agnostic_nms: false
+  retina_masks: true
+  transport_image: true
+  result_topic_name: "/berry_detection_result"
+  visualize_detections: true
+  visualize_topic_name: "/yolo_segmentation_image"

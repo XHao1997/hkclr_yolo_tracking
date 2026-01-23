@@ -1,0 +1,27 @@
+yolo_detection_node:
+  ros__parameters:
+    # node configuration for YOLO detection
+    image_raw_topic: "/rgbd_camera/image"
+    image_reliability: 2
+    yolo_encoding: "bgr8"
+    visualize_result: true
+
+
+    # yolo model parameters
+    device: "cuda:0"
+    model: "/home/hao/hkclr_yolo_tracking/src/hkclr_berry_nbv_yolo/weights/best.pt"
+
+    agnostic_nms: false
+    conf_threshold: 0.55
+    iou_threshold: 0.45
+
+    fuse_model: true
+    half: false
+    
+    image_height: 480
+    image_width: 640
+    retina_masks: false
+
+    result_topic_name: "/berry_detection_result"
+    detection_visualize_topic_name: "/yolo_detection_image"
+    segment_visualize_topic_name: "/yolo_detection_mask"

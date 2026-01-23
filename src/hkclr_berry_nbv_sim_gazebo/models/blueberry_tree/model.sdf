@@ -7,8 +7,8 @@
 
       <!-- ===== 平台：白色 ===== -->
       <visual name="platform_visual">
-        <pose>0 0 0.05 0 0 0</pose>
-        <geometry><box><size>1.2 1.2 0.10</size></box></geometry>
+        <pose>0 0 0.08 0 0 0</pose>
+        <geometry><box><size>1.2 1.2 0.16</size></box></geometry>
         <material>
           <ambient>1 1 1 1</ambient>
           <diffuse>1 1 1 1</diffuse>
@@ -16,169 +16,237 @@
         </material>
       </visual>
 
-      <!-- ===== 树干：更细，3段（下粗上细）===== -->
+      <!-- ===== 树干：加高到约 1.32m 顶部（平台顶面 0.10m 起算）===== -->
       <visual name="trunk_1">
-        <pose>0 0 0.24 0 0 0</pose>
-        <geometry><cylinder><radius>0.055</radius><length>0.28</length></cylinder></geometry>
+        <pose>0 0 0.42 0 0 0</pose>
+        <geometry><cylinder><radius>0.060</radius><length>0.50</length></cylinder></geometry>
         <material><ambient>0.28 0.17 0.08 1</ambient><diffuse>0.42 0.24 0.10 1</diffuse><specular>0.06 0.06 0.06 1</specular></material>
       </visual>
 
       <visual name="trunk_2">
-        <pose>0 0 0.49 0 0 0</pose>
-        <geometry><cylinder><radius>0.045</radius><length>0.22</length></cylinder></geometry>
+        <pose>0 0 0.80 0 0 0</pose>
+        <geometry><cylinder><radius>0.050</radius><length>0.40</length></cylinder></geometry>
         <material><ambient>0.26 0.16 0.08 1</ambient><diffuse>0.40 0.22 0.10 1</diffuse><specular>0.06 0.06 0.06 1</specular></material>
       </visual>
 
       <visual name="trunk_3">
-        <pose>0 0 0.66 0 0 0</pose>
-        <geometry><cylinder><radius>0.035</radius><length>0.18</length></cylinder></geometry>
+        <pose>0 0 1.16 0 0 0</pose>
+        <geometry><cylinder><radius>0.040</radius><length>0.32</length></cylinder></geometry>
         <material><ambient>0.25 0.15 0.07 1</ambient><diffuse>0.38 0.20 0.09 1</diffuse><specular>0.06 0.06 0.06 1</specular></material>
       </visual>
 
-      <!-- ===== 树枝（视觉连接到树干）===== -->
+      <!-- ===== 树枝：整体抬高 + 加长 ===== -->
       <visual name="branch_a">
-        <pose>0.06 0.00 0.60 0 1.20 0.00</pose>
-        <geometry><cylinder><radius>0.009</radius><length>0.36</length></cylinder></geometry>
+        <pose>0.08 0.00 1.12 0 1.20 0.00</pose>
+        <geometry><cylinder><radius>0.012</radius><length>0.65</length></cylinder></geometry>
         <material><ambient>0.24 0.15 0.07 1</ambient><diffuse>0.36 0.20 0.09 1</diffuse><specular>0.04 0.04 0.04 1</specular></material>
       </visual>
 
       <visual name="branch_b">
-        <pose>-0.04 0.05 0.58 0 1.15 2.20</pose>
-        <geometry><cylinder><radius>0.0085</radius><length>0.32</length></cylinder></geometry>
+        <pose>-0.05 0.06 1.10 0 1.15 2.20</pose>
+        <geometry><cylinder><radius>0.011</radius><length>0.60</length></cylinder></geometry>
         <material><ambient>0.24 0.15 0.07 1</ambient><diffuse>0.36 0.20 0.09 1</diffuse><specular>0.04 0.04 0.04 1</specular></material>
       </visual>
 
       <visual name="branch_c">
-        <pose>-0.03 -0.06 0.62 0 1.22 -2.00</pose>
-        <geometry><cylinder><radius>0.012</radius><length>0.36</length></cylinder></geometry>
+        <pose>-0.04 -0.07 1.14 0 1.22 -2.00</pose>
+        <geometry><cylinder><radius>0.013</radius><length>0.65</length></cylinder></geometry>
         <material><ambient>0.24 0.15 0.07 1</ambient><diffuse>0.36 0.20 0.09 1</diffuse><specular>0.04 0.04 0.04 1</specular></material>
       </visual>
 
       <visual name="branch_d">
-        <pose>0.02 -0.02 0.54 0 1.10 -0.80</pose>
-        <geometry><cylinder><radius>0.008</radius><length>0.30</length></cylinder></geometry>
+        <pose>0.03 -0.03 1.02 0 1.10 -0.80</pose>
+        <geometry><cylinder><radius>0.011</radius><length>0.55</length></cylinder></geometry>
         <material><ambient>0.24 0.15 0.07 1</ambient><diffuse>0.36 0.20 0.09 1</diffuse><specular>0.04 0.04 0.04 1</specular></material>
       </visual>
 
-      <!-- ===== 新增树枝（用于新增蓝莓簇）===== -->
       <visual name="branch_e">
-        <pose>0.00 0.07 0.64 0 1.22 1.57</pose>
-        <geometry><cylinder><radius>0.008</radius><length>0.32</length></cylinder></geometry>
+        <pose>0.00 0.08 1.16 0 1.22 1.57</pose>
+        <geometry><cylinder><radius>0.011</radius><length>0.60</length></cylinder></geometry>
         <material><ambient>0.24 0.15 0.07 1</ambient><diffuse>0.36 0.20 0.09 1</diffuse><specular>0.04 0.04 0.04 1</specular></material>
       </visual>
 
       <visual name="branch_f">
-        <pose>0.00 -0.07 0.64 0 1.22 -1.57</pose>
-        <geometry><cylinder><radius>0.008</radius><length>0.32</length></cylinder></geometry>
+        <pose>0.00 -0.08 1.16 0 1.22 -1.57</pose>
+        <geometry><cylinder><radius>0.011</radius><length>0.60</length></cylinder></geometry>
         <material><ambient>0.24 0.15 0.07 1</ambient><diffuse>0.36 0.20 0.09 1</diffuse><specular>0.04 0.04 0.04 1</specular></material>
       </visual>
 
       <visual name="branch_g">
-        <pose>0.04 0.03 0.70 0 1.28 0.50</pose>
-        <geometry><cylinder><radius>0.008</radius><length>0.26</length></cylinder></geometry>
+        <pose>0.05 0.04 1.26 0 1.28 0.50</pose>
+        <geometry><cylinder><radius>0.011</radius><length>0.50</length></cylinder></geometry>
         <material><ambient>0.24 0.15 0.07 1</ambient><diffuse>0.36 0.20 0.09 1</diffuse><specular>0.04 0.04 0.04 1</specular></material>
       </visual>
 
       <visual name="branch_h">
-        <pose>-0.04 0.02 0.69 0 1.26 2.70</pose>
-        <geometry><cylinder><radius>0.008</radius><length>0.26</length></cylinder></geometry>
+        <pose>-0.05 0.03 1.25 0 1.26 2.70</pose>
+        <geometry><cylinder><radius>0.011</radius><length>0.50</length></cylinder></geometry>
         <material><ambient>0.24 0.15 0.07 1</ambient><diffuse>0.36 0.20 0.09 1</diffuse><specular>0.04 0.04 0.04 1</specular></material>
       </visual>
 
-      <!-- ===== 新增树枝 I/J（更靠顶部，做出 10 簇）===== -->
       <visual name="branch_i">
-        <pose>0.02 0.02 0.73 0 1.25 0.90</pose>
-        <geometry><cylinder><radius>0.008</radius><length>0.22</length></cylinder></geometry>
+        <pose>0.03 0.03 1.33 0 1.25 0.90</pose>
+        <geometry><cylinder><radius>0.010</radius><length>0.44</length></cylinder></geometry>
         <material><ambient>0.24 0.15 0.07 1</ambient><diffuse>0.36 0.20 0.09 1</diffuse><specular>0.04 0.04 0.04 1</specular></material>
       </visual>
 
       <visual name="branch_j">
-        <pose>-0.02 -0.02 0.73 0 1.25 -2.20</pose>
-        <geometry><cylinder><radius>0.008</radius><length>0.22</length></cylinder></geometry>
+        <pose>-0.03 -0.03 1.33 0 1.25 -2.20</pose>
+        <geometry><cylinder><radius>0.010</radius><length>0.44</length></cylinder></geometry>
         <material><ambient>0.24 0.15 0.07 1</ambient><diffuse>0.36 0.20 0.09 1</diffuse><specular>0.04 0.04 0.04 1</specular></material>
       </visual>
 
-      <!-- ===== 蓝莓：10 个簇（A-J），每簇 6 颗；尺寸更小、间距更自然（3D 起伏）===== -->
+      <!-- ===== Debug：树枝末端 tip（红色小球），确认簇是否贴近枝端；确认后可删除 ===== -->
+      <visual name="debug_tip_a"><pose>0.383 0.000 1.238 0 0 0</pose><geometry><sphere><radius>0.008</radius></sphere></geometry><material><ambient>1 0 0 1</ambient><diffuse>1 0 0 1</diffuse><specular>0.2 0.2 0.2 1</specular></material></visual>
+      <visual name="debug_tip_b"><pose>-0.211 0.281 1.223 0 0 0</pose><geometry><sphere><radius>0.008</radius></sphere></geometry><material><ambient>1 0 0 1</ambient><diffuse>1 0 0 1</diffuse><specular>0.2 0.2 0.2 1</specular></material></visual>
+      <visual name="debug_tip_c"><pose>-0.167 -0.348 1.252 0 0 0</pose><geometry><sphere><radius>0.008</radius></sphere></geometry><material><ambient>1 0 0 1</ambient><diffuse>1 0 0 1</diffuse><specular>0.2 0.2 0.2 1</specular></material></visual>
+      <visual name="debug_tip_d"><pose>0.201 -0.206 1.145 0 0 0</pose><geometry><sphere><radius>0.008</radius></sphere></geometry><material><ambient>1 0 0 1</ambient><diffuse>1 0 0 1</diffuse><specular>0.2 0.2 0.2 1</specular></material></visual>
+      <visual name="debug_tip_e"><pose>0.000 0.362 1.263 0 0 0</pose><geometry><sphere><radius>0.008</radius></sphere></geometry><material><ambient>1 0 0 1</ambient><diffuse>1 0 0 1</diffuse><specular>0.2 0.2 0.2 1</specular></material></visual>
+      <visual name="debug_tip_f"><pose>0.000 -0.362 1.263 0 0 0</pose><geometry><sphere><radius>0.008</radius></sphere></geometry><material><ambient>1 0 0 1</ambient><diffuse>1 0 0 1</diffuse><specular>0.2 0.2 0.2 1</specular></material></visual>
+      <visual name="debug_tip_g"><pose>0.260 0.155 1.332 0 0 0</pose><geometry><sphere><radius>0.008</radius></sphere></geometry><material><ambient>1 0 0 1</ambient><diffuse>1 0 0 1</diffuse><specular>0.2 0.2 0.2 1</specular></material></visual>
+      <visual name="debug_tip_h"><pose>-0.265 0.132 1.326 0 0 0</pose><geometry><sphere><radius>0.008</radius></sphere></geometry><material><ambient>1 0 0 1</ambient><diffuse>1 0 0 1</diffuse><specular>0.2 0.2 0.2 1</specular></material></visual>
+      <visual name="debug_tip_i"><pose>0.160 0.194 1.399 0 0 0</pose><geometry><sphere><radius>0.008</radius></sphere></geometry><material><ambient>1 0 0 1</ambient><diffuse>1 0 0 1</diffuse><specular>0.2 0.2 0.2 1</specular></material></visual>
+      <visual name="debug_tip_j"><pose>-0.153 -0.199 1.399 0 0 0</pose><geometry><sphere><radius>0.008</radius></sphere></geometry><material><ambient>1 0 0 1</ambient><diffuse>1 0 0 1</diffuse><specular>0.2 0.2 0.2 1</specular></material></visual>
 
-      <!-- ========= 簇 A（branch_a 末端附近）========= -->
-      <visual name="berry_a01"><pose>0.258  0.012 0.674 0 0 0</pose><geometry><sphere><radius>0.014</radius></sphere></geometry><material><ambient>0.22 0.10 0.44 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
-      <visual name="berry_a02"><pose>0.238 -0.018 0.658 0 0 0</pose><geometry><sphere><radius>0.012</radius></sphere></geometry><material><ambient>0.22 0.10 0.44 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
-      <visual name="berry_a03"><pose>0.214  0.020 0.668 0 0 0</pose><geometry><sphere><radius>0.013</radius></sphere></geometry><material><ambient>0.22 0.10 0.44 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
-      <visual name="berry_a04"><pose>0.206 -0.006 0.682 0 0 0</pose><geometry><sphere><radius>0.014</radius></sphere></geometry><material><ambient>0.22 0.10 0.44 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
-      <visual name="berry_a05"><pose>0.234  0.030 0.650 0 0 0</pose><geometry><sphere><radius>0.012</radius></sphere></geometry><material><ambient>0.22 0.10 0.44 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
-      <visual name="berry_a06"><pose>0.266 -0.022 0.664 0 0 0</pose><geometry><sphere><radius>0.013</radius></sphere></geometry><material><ambient>0.22 0.10 0.44 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <!-- ===== 蓝莓簇：保持“簇中心”贴近枝端不变，增大簇内间距（更大半径分布）=====
+           每簇 6 颗：围绕簇中心的偏移扩大到 ~2.6–3.0cm 量级（比之前更松散）。
+      -->
 
-      <!-- ========= 簇 B（branch_b 末端附近）========= -->
-      <visual name="berry_b01"><pose>-0.156 0.192 0.660 0 0 0</pose><geometry><sphere><radius>0.014</radius></sphere></geometry><material><ambient>0.20 0.10 0.42 1</ambient><diffuse>0.30 0.15 0.62 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
-      <visual name="berry_b02"><pose>-0.116 0.200 0.646 0 0 0</pose><geometry><sphere><radius>0.012</radius></sphere></geometry><material><ambient>0.20 0.10 0.42 1</ambient><diffuse>0.30 0.15 0.62 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
-      <visual name="berry_b03"><pose>-0.148 0.156 0.642 0 0 0</pose><geometry><sphere><radius>0.013</radius></sphere></geometry><material><ambient>0.20 0.10 0.42 1</ambient><diffuse>0.30 0.15 0.62 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
-      <visual name="berry_b04"><pose>-0.120 0.164 0.672 0 0 0</pose><geometry><sphere><radius>0.014</radius></sphere></geometry><material><ambient>0.20 0.10 0.42 1</ambient><diffuse>0.30 0.15 0.62 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
-      <visual name="berry_b05"><pose>-0.164 0.172 0.636 0 0 0</pose><geometry><sphere><radius>0.012</radius></sphere></geometry><material><ambient>0.20 0.10 0.42 1</ambient><diffuse>0.30 0.15 0.62 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
-      <visual name="berry_b06"><pose>-0.112 0.184 0.628 0 0 0</pose><geometry><sphere><radius>0.013</radius></sphere></geometry><material><ambient>0.20 0.10 0.42 1</ambient><diffuse>0.30 0.15 0.62 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <!-- Helper: materials -->
+      <!-- purpleA: ambient 0.22 0.10 0.44 / diffuse 0.32 0.16 0.68 -->
+      <!-- purpleB: ambient 0.20 0.10 0.42 / diffuse 0.30 0.15 0.62 -->
+      <!-- purpleC: ambient 0.24 0.10 0.44 / diffuse 0.34 0.16 0.66 -->
+      <!-- purpleD: ambient 0.22 0.10 0.46 / diffuse 0.32 0.16 0.68 -->
 
-      <!-- ========= 簇 C（branch_c 末端附近）========= -->
-      <visual name="berry_c01"><pose>-0.128 -0.198 0.694 0 0 0</pose><geometry><sphere><radius>0.014</radius></sphere></geometry><material><ambient>0.24 0.10 0.44 1</ambient><diffuse>0.34 0.16 0.66 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
-      <visual name="berry_c02"><pose>-0.084 -0.192 0.676 0 0 0</pose><geometry><sphere><radius>0.012</radius></sphere></geometry><material><ambient>0.24 0.10 0.44 1</ambient><diffuse>0.34 0.16 0.66 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
-      <visual name="berry_c03"><pose>-0.118 -0.238 0.672 0 0 0</pose><geometry><sphere><radius>0.013</radius></sphere></geometry><material><ambient>0.24 0.10 0.44 1</ambient><diffuse>0.34 0.16 0.66 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
-      <visual name="berry_c04"><pose>-0.086 -0.240 0.702 0 0 0</pose><geometry><sphere><radius>0.014</radius></sphere></geometry><material><ambient>0.24 0.10 0.44 1</ambient><diffuse>0.34 0.16 0.66 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
-      <visual name="berry_c05"><pose>-0.136 -0.222 0.666 0 0 0</pose><geometry><sphere><radius>0.012</radius></sphere></geometry><material><ambient>0.24 0.10 0.44 1</ambient><diffuse>0.34 0.16 0.66 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
-      <visual name="berry_c06"><pose>-0.078 -0.216 0.660 0 0 0</pose><geometry><sphere><radius>0.013</radius></sphere></geometry><material><ambient>0.24 0.10 0.44 1</ambient><diffuse>0.34 0.16 0.66 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <!-- ========= 簇 A（center ~ 0.355, 0.000, 1.228）========= -->
+      <visual name="berry_a01"><pose>0.385 0.000 1.238 0 0 0</pose><geometry><sphere><radius>0.014</radius></sphere></geometry><material><ambient>0.22 0.10 0.44 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_a02"><pose>0.367 0.026 1.222 0 0 0</pose><geometry><sphere><radius>0.012</radius></sphere></geometry><material><ambient>0.22 0.10 0.44 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_a03"><pose>0.340 0.028 1.240 0 0 0</pose><geometry><sphere><radius>0.013</radius></sphere></geometry><material><ambient>0.22 0.10 0.44 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_a04"><pose>0.325 0.000 1.218 0 0 0</pose><geometry><sphere><radius>0.014</radius></sphere></geometry><material><ambient>0.22 0.10 0.44 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_a05"><pose>0.343 -0.026 1.234 0 0 0</pose><geometry><sphere><radius>0.012</radius></sphere></geometry><material><ambient>0.22 0.10 0.44 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_a06"><pose>0.370 -0.028 1.220 0 0 0</pose><geometry><sphere><radius>0.013</radius></sphere></geometry><material><ambient>0.22 0.10 0.44 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
 
-      <!-- ========= 簇 D（branch_d 末端附近）========= -->
-      <visual name="berry_d01"><pose>0.140 -0.104 0.622 0 0 0</pose><geometry><sphere><radius>0.014</radius></sphere></geometry><material><ambient>0.22 0.10 0.46 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
-      <visual name="berry_d02"><pose>0.098 -0.092 0.606 0 0 0</pose><geometry><sphere><radius>0.012</radius></sphere></geometry><material><ambient>0.22 0.10 0.46 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
-      <visual name="berry_d03"><pose>0.132 -0.140 0.596 0 0 0</pose><geometry><sphere><radius>0.013</radius></sphere></geometry><material><ambient>0.22 0.10 0.46 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
-      <visual name="berry_d04"><pose>0.090 -0.128 0.626 0 0 0</pose><geometry><sphere><radius>0.014</radius></sphere></geometry><material><ambient>0.22 0.10 0.46 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
-      <!-- <visual name="berry_d05"><pose>0.152 -0.122 0.602 0 0 0</pose><geometry><sphere><radius>0.012</radius></sphere></geometry><material><ambient>0.22 0.10 0.46 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
-      <visual name="berry_d06"><pose>0.104 -0.150 0.590 0 0 0</pose><geometry><sphere><radius>0.013</radius></sphere></geometry><material><ambient>0.22 0.10 0.46 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual> -->
+      <!-- ========= 簇 B（center ~ -0.198, 0.253, 1.214）========= -->
+      <visual name="berry_b01"><pose>-0.168 0.253 1.224 0 0 0</pose><geometry><sphere><radius>0.014</radius></sphere></geometry><material><ambient>0.20 0.10 0.42 1</ambient><diffuse>0.30 0.15 0.62 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_b02"><pose>-0.186 0.279 1.208 0 0 0</pose><geometry><sphere><radius>0.012</radius></sphere></geometry><material><ambient>0.20 0.10 0.42 1</ambient><diffuse>0.30 0.15 0.62 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_b03"><pose>-0.213 0.281 1.226 0 0 0</pose><geometry><sphere><radius>0.013</radius></sphere></geometry><material><ambient>0.20 0.10 0.42 1</ambient><diffuse>0.30 0.15 0.62 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_b04"><pose>-0.228 0.253 1.204 0 0 0</pose><geometry><sphere><radius>0.014</radius></sphere></geometry><material><ambient>0.20 0.10 0.42 1</ambient><diffuse>0.30 0.15 0.62 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_b05"><pose>-0.210 0.227 1.220 0 0 0</pose><geometry><sphere><radius>0.012</radius></sphere></geometry><material><ambient>0.20 0.10 0.42 1</ambient><diffuse>0.30 0.15 0.62 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_b06"><pose>-0.183 0.225 1.206 0 0 0</pose><geometry><sphere><radius>0.013</radius></sphere></geometry><material><ambient>0.20 0.10 0.42 1</ambient><diffuse>0.30 0.15 0.62 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
 
-      <!-- ========= 簇 E（branch_e 末端附近）========= -->
-      <visual name="berry_e01"><pose>0.022  0.246 0.708 0 0 0</pose><geometry><sphere><radius>0.014</radius></sphere></geometry><material><ambient>0.22 0.10 0.44 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
-      <visual name="berry_e02"><pose>-0.026 0.242 0.692 0 0 0</pose><geometry><sphere><radius>0.012</radius></sphere></geometry><material><ambient>0.22 0.10 0.44 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
-      <visual name="berry_e03"><pose>0.016  0.200 0.690 0 0 0</pose><geometry><sphere><radius>0.013</radius></sphere></geometry><material><ambient>0.22 0.10 0.44 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
-      <visual name="berry_e04"><pose>-0.022 0.206 0.716 0 0 0</pose><geometry><sphere><radius>0.014</radius></sphere></geometry><material><ambient>0.22 0.10 0.44 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
-      <visual name="berry_e05"><pose>0.032  0.226 0.680 0 0 0</pose><geometry><sphere><radius>0.012</radius></sphere></geometry><material><ambient>0.22 0.10 0.44 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
-      <visual name="berry_e06"><pose>-0.032 0.222 0.678 0 0 0</pose><geometry><sphere><radius>0.013</radius></sphere></geometry><material><ambient>0.22 0.10 0.44 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <!-- ========= 簇 C（center ~ -0.157, -0.319, 1.249）========= -->
+      <visual name="berry_c01"><pose>-0.127 -0.319 1.259 0 0 0</pose><geometry><sphere><radius>0.014</radius></sphere></geometry><material><ambient>0.24 0.10 0.44 1</ambient><diffuse>0.34 0.16 0.66 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_c02"><pose>-0.145 -0.293 1.243 0 0 0</pose><geometry><sphere><radius>0.012</radius></sphere></geometry><material><ambient>0.24 0.10 0.44 1</ambient><diffuse>0.34 0.16 0.66 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_c03"><pose>-0.172 -0.291 1.261 0 0 0</pose><geometry><sphere><radius>0.013</radius></sphere></geometry><material><ambient>0.24 0.10 0.44 1</ambient><diffuse>0.34 0.16 0.66 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_c04"><pose>-0.187 -0.319 1.239 0 0 0</pose><geometry><sphere><radius>0.014</radius></sphere></geometry><material><ambient>0.24 0.10 0.44 1</ambient><diffuse>0.34 0.16 0.66 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_c05"><pose>-0.169 -0.345 1.255 0 0 0</pose><geometry><sphere><radius>0.012</radius></sphere></geometry><material><ambient>0.24 0.10 0.44 1</ambient><diffuse>0.34 0.16 0.66 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_c06"><pose>-0.142 -0.347 1.241 0 0 0</pose><geometry><sphere><radius>0.013</radius></sphere></geometry><material><ambient>0.24 0.10 0.44 1</ambient><diffuse>0.34 0.16 0.66 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
 
-      <!-- ========= 簇 F（branch_f 末端附近）========= -->
-      <visual name="berry_f01"><pose>0.022 -0.246 0.708 0 0 0</pose><geometry><sphere><radius>0.014</radius></sphere></geometry><material><ambient>0.24 0.10 0.44 1</ambient><diffuse>0.34 0.16 0.66 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
-      <visual name="berry_f02"><pose>-0.026 -0.242 0.692 0 0 0</pose><geometry><sphere><radius>0.012</radius></sphere></geometry><material><ambient>0.24 0.10 0.44 1</ambient><diffuse>0.34 0.16 0.66 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
-      <visual name="berry_f03"><pose>0.016 -0.200 0.690 0 0 0</pose><geometry><sphere><radius>0.013</radius></sphere></geometry><material><ambient>0.24 0.10 0.44 1</ambient><diffuse>0.34 0.16 0.66 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
-      <visual name="berry_f04"><pose>-0.022 -0.206 0.716 0 0 0</pose><geometry><sphere><radius>0.014</radius></sphere></geometry><material><ambient>0.24 0.10 0.44 1</ambient><diffuse>0.34 0.16 0.66 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
-      <!-- <visual name="berry_f05"><pose>0.032 -0.226 0.680 0 0 0</pose><geometry><sphere><radius>0.012</radius></sphere></geometry><material><ambient>0.24 0.10 0.44 1</ambient><diffuse>0.34 0.16 0.66 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
-      <visual name="berry_f06"><pose>-0.032 -0.222 0.678 0 0 0</pose><geometry><sphere><radius>0.013</radius></sphere></geometry><material><ambient>0.24 0.10 0.44 1</ambient><diffuse>0.34 0.16 0.66 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual> -->
+      <!-- ========= 簇 D（center ~ 0.187, -0.180, 1.140）========= -->
+      <visual name="berry_d01"><pose>0.217 -0.180 1.150 0 0 0</pose><geometry><sphere><radius>0.014</radius></sphere></geometry><material><ambient>0.22 0.10 0.46 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_d02"><pose>0.199 -0.154 1.134 0 0 0</pose><geometry><sphere><radius>0.012</radius></sphere></geometry><material><ambient>0.22 0.10 0.46 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_d03"><pose>0.172 -0.152 1.152 0 0 0</pose><geometry><sphere><radius>0.013</radius></sphere></geometry><material><ambient>0.22 0.10 0.46 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_d04"><pose>0.157 -0.180 1.130 0 0 0</pose><geometry><sphere><radius>0.014</radius></sphere></geometry><material><ambient>0.22 0.10 0.46 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_d05"><pose>0.175 -0.206 1.146 0 0 0</pose><geometry><sphere><radius>0.012</radius></sphere></geometry><material><ambient>0.22 0.10 0.46 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_d06"><pose>0.202 -0.208 1.132 0 0 0</pose><geometry><sphere><radius>0.013</radius></sphere></geometry><material><ambient>0.22 0.10 0.46 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
 
-      <!-- ========= 簇 G（branch_g 末端附近）========= -->
-      <visual name="berry_g01"><pose>0.176 0.116 0.748 0 0 0</pose><geometry><sphere><radius>0.013</radius></sphere></geometry><material><ambient>0.22 0.10 0.44 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
-      <visual name="berry_g02"><pose>0.132 0.120 0.732 0 0 0</pose><geometry><sphere><radius>0.012</radius></sphere></geometry><material><ambient>0.22 0.10 0.44 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
-      <visual name="berry_g03"><pose>0.168 0.070 0.728 0 0 0</pose><geometry><sphere><radius>0.014</radius></sphere></geometry><material><ambient>0.22 0.10 0.44 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
-      <visual name="berry_g04"><pose>0.126 0.076 0.756 0 0 0</pose><geometry><sphere><radius>0.013</radius></sphere></geometry><material><ambient>0.22 0.10 0.44 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
-      <visual name="berry_g05"><pose>0.184 0.090 0.722 0 0 0</pose><geometry><sphere><radius>0.012</radius></sphere></geometry><material><ambient>0.22 0.10 0.44 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
-      <visual name="berry_g06"><pose>0.142 0.058 0.716 0 0 0</pose><geometry><sphere><radius>0.013</radius></sphere></geometry><material><ambient>0.22 0.10 0.44 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <!-- ========= 簇 E（center ~ 0.012, 0.328, 1.258）========= -->
+      <visual name="berry_e01"><pose>0.042 0.328 1.268 0 0 0</pose><geometry><sphere><radius>0.014</radius></sphere></geometry><material><ambient>0.22 0.10 0.44 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_e02"><pose>0.024 0.354 1.252 0 0 0</pose><geometry><sphere><radius>0.012</radius></sphere></geometry><material><ambient>0.22 0.10 0.44 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_e03"><pose>-0.003 0.356 1.270 0 0 0</pose><geometry><sphere><radius>0.013</radius></sphere></geometry><material><ambient>0.22 0.10 0.44 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_e04"><pose>-0.018 0.328 1.248 0 0 0</pose><geometry><sphere><radius>0.014</radius></sphere></geometry><material><ambient>0.22 0.10 0.44 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_e05"><pose>0.000 0.302 1.264 0 0 0</pose><geometry><sphere><radius>0.012</radius></sphere></geometry><material><ambient>0.22 0.10 0.44 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_e06"><pose>0.027 0.300 1.250 0 0 0</pose><geometry><sphere><radius>0.013</radius></sphere></geometry><material><ambient>0.22 0.10 0.44 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
 
-      <!-- ========= 簇 H（branch_h 末端附近）========= -->
-      <visual name="berry_h01"><pose>-0.178 0.098 0.742 0 0 0</pose><geometry><sphere><radius>0.013</radius></sphere></geometry><material><ambient>0.20 0.10 0.42 1</ambient><diffuse>0.30 0.15 0.62 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
-      <visual name="berry_h02"><pose>-0.134 0.106 0.726 0 0 0</pose><geometry><sphere><radius>0.012</radius></sphere></geometry><material><ambient>0.20 0.10 0.42 1</ambient><diffuse>0.30 0.15 0.62 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
-      <visual name="berry_h03"><pose>-0.170 0.050 0.720 0 0 0</pose><geometry><sphere><radius>0.014</radius></sphere></geometry><material><ambient>0.20 0.10 0.42 1</ambient><diffuse>0.30 0.15 0.62 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
-      <visual name="berry_h04"><pose>-0.130 0.058 0.750 0 0 0</pose><geometry><sphere><radius>0.013</radius></sphere></geometry><material><ambient>0.20 0.10 0.42 1</ambient><diffuse>0.30 0.15 0.62 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
-      <visual name="berry_h05"><pose>-0.188 0.080 0.718 0 0 0</pose><geometry><sphere><radius>0.012</radius></sphere></geometry><material><ambient>0.20 0.10 0.42 1</ambient><diffuse>0.30 0.15 0.62 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
-      <visual name="berry_h06"><pose>-0.146 0.038 0.712 0 0 0</pose><geometry><sphere><radius>0.013</radius></sphere></geometry><material><ambient>0.20 0.10 0.42 1</ambient><diffuse>0.30 0.15 0.62 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <!-- ========= 簇 F（center ~ -0.012, -0.328, 1.258）========= -->
+      <visual name="berry_f01"><pose>0.018 -0.328 1.268 0 0 0</pose><geometry><sphere><radius>0.014</radius></sphere></geometry><material><ambient>0.24 0.10 0.44 1</ambient><diffuse>0.34 0.16 0.66 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_f02"><pose>0.000 -0.302 1.252 0 0 0</pose><geometry><sphere><radius>0.012</radius></sphere></geometry><material><ambient>0.24 0.10 0.44 1</ambient><diffuse>0.34 0.16 0.66 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_f03"><pose>-0.027 -0.300 1.270 0 0 0</pose><geometry><sphere><radius>0.013</radius></sphere></geometry><material><ambient>0.24 0.10 0.44 1</ambient><diffuse>0.34 0.16 0.66 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_f04"><pose>-0.042 -0.328 1.248 0 0 0</pose><geometry><sphere><radius>0.014</radius></sphere></geometry><material><ambient>0.24 0.10 0.44 1</ambient><diffuse>0.34 0.16 0.66 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_f05"><pose>-0.024 -0.354 1.264 0 0 0</pose><geometry><sphere><radius>0.012</radius></sphere></geometry><material><ambient>0.24 0.10 0.44 1</ambient><diffuse>0.34 0.16 0.66 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_f06"><pose>0.003 -0.356 1.250 0 0 0</pose><geometry><sphere><radius>0.013</radius></sphere></geometry><material><ambient>0.24 0.10 0.44 1</ambient><diffuse>0.34 0.16 0.66 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
 
-      <!-- ========= 簇 I（branch_i 末端附近：更靠顶部）========= -->
-      <visual name="berry_i01"><pose>0.142 0.118 0.792 0 0 0</pose><geometry><sphere><radius>0.013</radius></sphere></geometry><material><ambient>0.22 0.10 0.44 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
-      <visual name="berry_i02"><pose>0.108 0.108 0.776 0 0 0</pose><geometry><sphere><radius>0.012</radius></sphere></geometry><material><ambient>0.22 0.10 0.44 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
-      <visual name="berry_i03"><pose>0.136 0.082 0.772 0 0 0</pose><geometry><sphere><radius>0.014</radius></sphere></geometry><material><ambient>0.22 0.10 0.44 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
-      <visual name="berry_i04"><pose>0.104 0.084 0.800 0 0 0</pose><geometry><sphere><radius>0.013</radius></sphere></geometry><material><ambient>0.22 0.10 0.44 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
-      <visual name="berry_i05"><pose>0.154 0.098 0.770 0 0 0</pose><geometry><sphere><radius>0.012</radius></sphere></geometry><material><ambient>0.22 0.10 0.44 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
-      <visual name="berry_i06"><pose>0.118 0.070 0.760 0 0 0</pose><geometry><sphere><radius>0.013</radius></sphere></geometry><material><ambient>0.22 0.10 0.44 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <!-- ========= 簇 G（center ~ 0.236, 0.151, 1.331）========= -->
+      <visual name="berry_g01"><pose>0.266 0.151 1.341 0 0 0</pose><geometry><sphere><radius>0.014</radius></sphere></geometry><material><ambient>0.22 0.10 0.44 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_g02"><pose>0.248 0.177 1.325 0 0 0</pose><geometry><sphere><radius>0.012</radius></sphere></geometry><material><ambient>0.22 0.10 0.44 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_g03"><pose>0.221 0.179 1.343 0 0 0</pose><geometry><sphere><radius>0.013</radius></sphere></geometry><material><ambient>0.22 0.10 0.44 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_g04"><pose>0.206 0.151 1.321 0 0 0</pose><geometry><sphere><radius>0.014</radius></sphere></geometry><material><ambient>0.22 0.10 0.44 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_g05"><pose>0.224 0.125 1.337 0 0 0</pose><geometry><sphere><radius>0.012</radius></sphere></geometry><material><ambient>0.22 0.10 0.44 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_g06"><pose>0.251 0.123 1.323 0 0 0</pose><geometry><sphere><radius>0.013</radius></sphere></geometry><material><ambient>0.22 0.10 0.44 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
 
-      <!-- ========= 簇 J（branch_j 末端附近：更靠顶部）========= -->
-      <visual name="berry_j01"><pose>-0.142 -0.118 0.792 0 0 0</pose><geometry><sphere><radius>0.013</radius></sphere></geometry><material><ambient>0.20 0.10 0.42 1</ambient><diffuse>0.30 0.15 0.62 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
-      <visual name="berry_j02"><pose>-0.108 -0.108 0.776 0 0 0</pose><geometry><sphere><radius>0.012</radius></sphere></geometry><material><ambient>0.20 0.10 0.42 1</ambient><diffuse>0.30 0.15 0.62 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
-      <visual name="berry_j03"><pose>-0.136 -0.082 0.772 0 0 0</pose><geometry><sphere><radius>0.014</radius></sphere></geometry><material><ambient>0.20 0.10 0.42 1</ambient><diffuse>0.30 0.15 0.62 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
-      <visual name="berry_j04"><pose>-0.104 -0.084 0.800 0 0 0</pose><geometry><sphere><radius>0.013</radius></sphere></geometry><material><ambient>0.20 0.10 0.42 1</ambient><diffuse>0.30 0.15 0.62 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
-      <visual name="berry_j05"><pose>-0.154 -0.098 0.770 0 0 0</pose><geometry><sphere><radius>0.012</radius></sphere></geometry><material><ambient>0.20 0.10 0.42 1</ambient><diffuse>0.30 0.15 0.62 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
-      <visual name="berry_j06"><pose>-0.118 -0.070 0.760 0 0 0</pose><geometry><sphere><radius>0.013</radius></sphere></geometry><material><ambient>0.20 0.10 0.42 1</ambient><diffuse>0.30 0.15 0.62 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <!-- ========= 簇 H（center ~ -0.230, 0.110, 1.326）========= -->
+      <visual name="berry_h01"><pose>-0.200 0.110 1.336 0 0 0</pose><geometry><sphere><radius>0.014</radius></sphere></geometry><material><ambient>0.20 0.10 0.42 1</ambient><diffuse>0.30 0.15 0.62 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_h02"><pose>-0.218 0.136 1.320 0 0 0</pose><geometry><sphere><radius>0.012</radius></sphere></geometry><material><ambient>0.20 0.10 0.42 1</ambient><diffuse>0.30 0.15 0.62 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_h03"><pose>-0.245 0.138 1.338 0 0 0</pose><geometry><sphere><radius>0.013</radius></sphere></geometry><material><ambient>0.20 0.10 0.42 1</ambient><diffuse>0.30 0.15 0.62 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_h04"><pose>-0.260 0.110 1.316 0 0 0</pose><geometry><sphere><radius>0.014</radius></sphere></geometry><material><ambient>0.20 0.10 0.42 1</ambient><diffuse>0.30 0.15 0.62 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_h05"><pose>-0.242 0.084 1.332 0 0 0</pose><geometry><sphere><radius>0.012</radius></sphere></geometry><material><ambient>0.20 0.10 0.42 1</ambient><diffuse>0.30 0.15 0.62 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_h06"><pose>-0.215 0.082 1.318 0 0 0</pose><geometry><sphere><radius>0.013</radius></sphere></geometry><material><ambient>0.20 0.10 0.42 1</ambient><diffuse>0.30 0.15 0.62 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+
+      <!-- ========= 簇 I（center ~ 0.160, 0.175, 1.396）========= -->
+      <visual name="berry_i01"><pose>0.190 0.175 1.406 0 0 0</pose><geometry><sphere><radius>0.014</radius></sphere></geometry><material><ambient>0.22 0.10 0.44 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_i02"><pose>0.172 0.201 1.390 0 0 0</pose><geometry><sphere><radius>0.012</radius></sphere></geometry><material><ambient>0.22 0.10 0.44 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_i03"><pose>0.145 0.203 1.408 0 0 0</pose><geometry><sphere><radius>0.013</radius></sphere></geometry><material><ambient>0.22 0.10 0.44 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_i04"><pose>0.130 0.175 1.386 0 0 0</pose><geometry><sphere><radius>0.014</radius></sphere></geometry><material><ambient>0.22 0.10 0.44 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_i05"><pose>0.148 0.149 1.402 0 0 0</pose><geometry><sphere><radius>0.012</radius></sphere></geometry><material><ambient>0.22 0.10 0.44 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_i06"><pose>0.175 0.147 1.388 0 0 0</pose><geometry><sphere><radius>0.013</radius></sphere></geometry><material><ambient>0.22 0.10 0.44 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+
+      <!-- ========= 簇 J（center ~ -0.153, -0.175, 1.396）========= -->
+      <visual name="berry_j01"><pose>-0.123 -0.175 1.406 0 0 0</pose><geometry><sphere><radius>0.014</radius></sphere></geometry><material><ambient>0.20 0.10 0.42 1</ambient><diffuse>0.30 0.15 0.62 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_j02"><pose>-0.141 -0.149 1.390 0 0 0</pose><geometry><sphere><radius>0.012</radius></sphere></geometry><material><ambient>0.20 0.10 0.42 1</ambient><diffuse>0.30 0.15 0.62 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_j03"><pose>-0.168 -0.147 1.408 0 0 0</pose><geometry><sphere><radius>0.013</radius></sphere></geometry><material><ambient>0.20 0.10 0.42 1</ambient><diffuse>0.30 0.15 0.62 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_j04"><pose>-0.183 -0.175 1.386 0 0 0</pose><geometry><sphere><radius>0.014</radius></sphere></geometry><material><ambient>0.20 0.10 0.42 1</ambient><diffuse>0.30 0.15 0.62 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_j05"><pose>-0.165 -0.201 1.402 0 0 0</pose><geometry><sphere><radius>0.012</radius></sphere></geometry><material><ambient>0.20 0.10 0.42 1</ambient><diffuse>0.30 0.15 0.62 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_j06"><pose>-0.138 -0.203 1.388 0 0 0</pose><geometry><sphere><radius>0.013</radius></sphere></geometry><material><ambient>0.20 0.10 0.42 1</ambient><diffuse>0.30 0.15 0.62 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+
+      <!-- ========= 额外簇：K~P（仍靠近枝端附近，但与 A~J 不重叠）========= -->
+
+      <!-- K（branch_a 内缩一点） center ~ 0.289, 0.000, 1.201 -->
+      <visual name="berry_k01"><pose>0.319 0.000 1.211 0 0 0</pose><geometry><sphere><radius>0.014</radius></sphere></geometry><material><ambient>0.22 0.10 0.44 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_k02"><pose>0.301 0.026 1.195 0 0 0</pose><geometry><sphere><radius>0.012</radius></sphere></geometry><material><ambient>0.22 0.10 0.44 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_k03"><pose>0.274 0.028 1.213 0 0 0</pose><geometry><sphere><radius>0.013</radius></sphere></geometry><material><ambient>0.22 0.10 0.44 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_k04"><pose>0.259 0.000 1.191 0 0 0</pose><geometry><sphere><radius>0.014</radius></sphere></geometry><material><ambient>0.22 0.10 0.44 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_k05"><pose>0.277 -0.026 1.207 0 0 0</pose><geometry><sphere><radius>0.012</radius></sphere></geometry><material><ambient>0.22 0.10 0.44 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_k06"><pose>0.304 -0.028 1.193 0 0 0</pose><geometry><sphere><radius>0.013</radius></sphere></geometry><material><ambient>0.22 0.10 0.44 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+
+      <!-- L（branch_b 内缩一点） center ~ -0.158, 0.231, 1.191 -->
+      <visual name="berry_l01"><pose>-0.128 0.231 1.201 0 0 0</pose><geometry><sphere><radius>0.014</radius></sphere></geometry><material><ambient>0.20 0.10 0.42 1</ambient><diffuse>0.30 0.15 0.62 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_l02"><pose>-0.146 0.257 1.185 0 0 0</pose><geometry><sphere><radius>0.012</radius></sphere></geometry><material><ambient>0.20 0.10 0.42 1</ambient><diffuse>0.30 0.15 0.62 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_l03"><pose>-0.173 0.259 1.203 0 0 0</pose><geometry><sphere><radius>0.013</radius></sphere></geometry><material><ambient>0.20 0.10 0.42 1</ambient><diffuse>0.30 0.15 0.62 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_l04"><pose>-0.188 0.231 1.181 0 0 0</pose><geometry><sphere><radius>0.014</radius></sphere></geometry><material><ambient>0.20 0.10 0.42 1</ambient><diffuse>0.30 0.15 0.62 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_l05"><pose>-0.170 0.205 1.197 0 0 0</pose><geometry><sphere><radius>0.012</radius></sphere></geometry><material><ambient>0.20 0.10 0.42 1</ambient><diffuse>0.30 0.15 0.62 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_l06"><pose>-0.143 0.203 1.183 0 0 0</pose><geometry><sphere><radius>0.013</radius></sphere></geometry><material><ambient>0.20 0.10 0.42 1</ambient><diffuse>0.30 0.15 0.62 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+
+      <!-- M（branch_c 更下方一点） center ~ -0.155, -0.394, 1.273 -->
+      <visual name="berry_m01"><pose>-0.125 -0.394 1.283 0 0 0</pose><geometry><sphere><radius>0.014</radius></sphere></geometry><material><ambient>0.24 0.10 0.44 1</ambient><diffuse>0.34 0.16 0.66 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_m02"><pose>-0.143 -0.368 1.267 0 0 0</pose><geometry><sphere><radius>0.012</radius></sphere></geometry><material><ambient>0.24 0.10 0.44 1</ambient><diffuse>0.34 0.16 0.66 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_m03"><pose>-0.170 -0.366 1.285 0 0 0</pose><geometry><sphere><radius>0.013</radius></sphere></geometry><material><ambient>0.24 0.10 0.44 1</ambient><diffuse>0.34 0.16 0.66 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_m04"><pose>-0.185 -0.394 1.263 0 0 0</pose><geometry><sphere><radius>0.014</radius></sphere></geometry><material><ambient>0.24 0.10 0.44 1</ambient><diffuse>0.34 0.16 0.66 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_m05"><pose>-0.167 -0.420 1.279 0 0 0</pose><geometry><sphere><radius>0.012</radius></sphere></geometry><material><ambient>0.24 0.10 0.44 1</ambient><diffuse>0.34 0.16 0.66 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_m06"><pose>-0.140 -0.422 1.265 0 0 0</pose><geometry><sphere><radius>0.013</radius></sphere></geometry><material><ambient>0.24 0.10 0.44 1</ambient><diffuse>0.34 0.16 0.66 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+
+      <!-- N（branch_e 更上方一点） center ~ 0.012, 0.394, 1.284 -->
+      <visual name="berry_n01"><pose>0.042 0.394 1.294 0 0 0</pose><geometry><sphere><radius>0.014</radius></sphere></geometry><material><ambient>0.22 0.10 0.44 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_n02"><pose>0.024 0.420 1.278 0 0 0</pose><geometry><sphere><radius>0.012</radius></sphere></geometry><material><ambient>0.22 0.10 0.44 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_n03"><pose>-0.003 0.422 1.296 0 0 0</pose><geometry><sphere><radius>0.013</radius></sphere></geometry><material><ambient>0.22 0.10 0.44 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_n04"><pose>-0.018 0.394 1.274 0 0 0</pose><geometry><sphere><radius>0.014</radius></sphere></geometry><material><ambient>0.22 0.10 0.44 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_n05"><pose>0.000 0.368 1.290 0 0 0</pose><geometry><sphere><radius>0.012</radius></sphere></geometry><material><ambient>0.22 0.10 0.44 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_n06"><pose>0.027 0.366 1.276 0 0 0</pose><geometry><sphere><radius>0.013</radius></sphere></geometry><material><ambient>0.22 0.10 0.44 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+
+      <!-- O（branch_f 更上方一点） center ~ -0.012, -0.394, 1.284 -->
+      <visual name="berry_o01"><pose>0.018 -0.394 1.294 0 0 0</pose><geometry><sphere><radius>0.014</radius></sphere></geometry><material><ambient>0.24 0.10 0.44 1</ambient><diffuse>0.34 0.16 0.66 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_o02"><pose>0.000 -0.368 1.278 0 0 0</pose><geometry><sphere><radius>0.012</radius></sphere></geometry><material><ambient>0.24 0.10 0.44 1</ambient><diffuse>0.34 0.16 0.66 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_o03"><pose>-0.027 -0.366 1.296 0 0 0</pose><geometry><sphere><radius>0.013</radius></sphere></geometry><material><ambient>0.24 0.10 0.44 1</ambient><diffuse>0.34 0.16 0.66 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_o04"><pose>-0.042 -0.394 1.274 0 0 0</pose><geometry><sphere><radius>0.014</radius></sphere></geometry><material><ambient>0.24 0.10 0.44 1</ambient><diffuse>0.34 0.16 0.66 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_o05"><pose>-0.024 -0.420 1.290 0 0 0</pose><geometry><sphere><radius>0.012</radius></sphere></geometry><material><ambient>0.24 0.10 0.44 1</ambient><diffuse>0.34 0.16 0.66 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_o06"><pose>0.003 -0.422 1.276 0 0 0</pose><geometry><sphere><radius>0.013</radius></sphere></geometry><material><ambient>0.24 0.10 0.44 1</ambient><diffuse>0.34 0.16 0.66 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+
+      <!-- P（branch_g 内缩一点） center ~ 0.174, 0.150, 1.305 -->
+      <visual name="berry_p01"><pose>0.204 0.150 1.315 0 0 0</pose><geometry><sphere><radius>0.014</radius></sphere></geometry><material><ambient>0.22 0.10 0.44 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_p02"><pose>0.186 0.176 1.299 0 0 0</pose><geometry><sphere><radius>0.012</radius></sphere></geometry><material><ambient>0.22 0.10 0.44 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_p03"><pose>0.159 0.178 1.317 0 0 0</pose><geometry><sphere><radius>0.013</radius></sphere></geometry><material><ambient>0.22 0.10 0.44 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_p04"><pose>0.144 0.150 1.295 0 0 0</pose><geometry><sphere><radius>0.014</radius></sphere></geometry><material><ambient>0.22 0.10 0.44 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_p05"><pose>0.162 0.124 1.311 0 0 0</pose><geometry><sphere><radius>0.012</radius></sphere></geometry><material><ambient>0.22 0.10 0.44 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
+      <visual name="berry_p06"><pose>0.189 0.122 1.297 0 0 0</pose><geometry><sphere><radius>0.013</radius></sphere></geometry><material><ambient>0.22 0.10 0.44 1</ambient><diffuse>0.32 0.16 0.68 1</diffuse><specular>0.20 0.20 0.25 1</specular></material></visual>
 
     </link>
   </model>

@@ -11,6 +11,13 @@
   gz_type_name: "gz.msgs.Image"
   direction: "GZ_TO_ROS"
 
+- ros_topic_name: "/rgbd_camera_bottom/image"
+  gz_topic_name: "/rgbd_camera_bottom/image"
+  ros_type_name: "sensor_msgs/msg/Image"
+  gz_type_name: "gz.msgs.Image"
+  direction: "GZ_TO_ROS"
+
+
 # CameraInfo (RGB)
 - ros_topic_name: "/rgbd_camera/camera_info"
   gz_topic_name: "/rgbd_camera/camera_info"
@@ -18,9 +25,22 @@
   gz_type_name: "gz.msgs.CameraInfo"
   direction: "GZ_TO_ROS"
 
+- ros_topic_name: "/rgbd_camera_bottom/camera_info"
+  gz_topic_name: "/rgbd_camera_bottom/camera_info"
+  ros_type_name: "sensor_msgs/msg/CameraInfo"
+  gz_type_name: "gz.msgs.CameraInfo"
+  direction: "GZ_TO_ROS"
+
+
 # Depth image (often gz.msgs.Image too)
 - ros_topic_name: "/rgbd_camera/depth_image"
   gz_topic_name: "/rgbd_camera/depth_image"
+  ros_type_name: "sensor_msgs/msg/Image"
+  gz_type_name: "gz.msgs.Image"
+  direction: "GZ_TO_ROS"
+
+- ros_topic_name: "/rgbd_camera_bottom/depth_image"
+  gz_topic_name: "/rgbd_camera_bottom/depth_image"
   ros_type_name: "sensor_msgs/msg/Image"
   gz_type_name: "gz.msgs.Image"
   direction: "GZ_TO_ROS"
@@ -32,6 +52,11 @@
   gz_type_name: "gz.msgs.PointCloudPacked"
   direction: "GZ_TO_ROS"
 
+- ros_topic_name: "/rgbd_camera_bottom/points"
+  gz_topic_name: "/rgbd_camera_bottom/points"
+  ros_type_name: "sensor_msgs/msg/PointCloud2"
+  gz_type_name: "gz.msgs.PointCloudPacked"
+  direction: "GZ_TO_ROS"
 
 # - ros_topic_name: /tf
 #   gz_topic_name: /model/rgbd_camera_model/pose
@@ -44,6 +69,12 @@
   ros_type_name: "tf2_msgs/msg/TFMessage"
   gz_type_name: "gz.msgs.Pose_V"
   direction: GZ_TO_ROS
+
+- ros_topic_name: "/tf"
+  gz_topic_name: "/model/rgbd_camera_bottom/pose"
+  ros_type_name: "tf2_msgs/msg/TFMessage"
+  gz_type_name: "gz.msgs.Pose_V"
+  direction: "GZ_TO_ROS"
 
 - ros_topic_name: /rgbd_camera/cmd_vel
   gz_topic_name: /rgbd_camera/cmd_vel

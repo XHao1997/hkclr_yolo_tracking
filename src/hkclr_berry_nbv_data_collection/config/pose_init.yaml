@@ -1,0 +1,36 @@
+joystick_test_node:
+  ros__parameters:
+      poses:
+        - pose_init
+        - pose_1
+        - pose_2
+        - pose_3
+      predefined_poses:
+        pose_init:
+            x: 0.70
+            y: 0.00
+            z: 1.50
+            roll: 0.0
+            pitch: 1.0
+            yaw: -3.14
+        pose_1:
+            x: 0.60
+            y: 0.10
+            z: 1.40
+            roll: 0.0
+            pitch: 0.8
+            yaw: -2.80
+        pose_2:
+            x: 0.55
+            y: -0.15
+            z: 1.35
+            roll: 0.0
+            pitch: 0.9
+            yaw: -3.00
+        pose_3:
+            x: 0.65
+            y: 0.05
+            z: 1.45
+            roll: 0.0
+            pitch: 1.1
+            yaw: -3.20
